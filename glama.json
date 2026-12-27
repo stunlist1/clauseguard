@@ -1,0 +1,10 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "ClauseGuard",
+  "description": "Zero-retention contract and ToS risk and redline engine via Streamable HTTP MCP and x402.",
+  "homepage": "https://clauseguard.stunlist.com",
+  "endpoint": "https://clauseguard.stunlist.com/mcp",
+  "maintainers": [
+    "stunlist1"
+  ]
+}

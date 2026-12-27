@@ -1,0 +1,12 @@
+{
+  "name": "clauseguard",
+  "version": "1.0.0",
+  "description": "Zero-retention contract, MSA, NDA, SOW, and SaaS ToS risk and redline engine for AI agents.",
+  "homepage": "https://clauseguard.stunlist.com",
+  "transport": "streamable-http",
+  "url": "https://clauseguard.stunlist.com/mcp",
+  "tools": [
+    "clauseguard_audit_contract",
+    "clauseguard_audit_url"
+  ]
+}

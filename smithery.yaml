@@ -1,0 +1,9 @@
+name: clauseguard
+displayName: ClauseGuard — Contract & ToS Risk and Redline Engine
+description: Zero-retention contract, MSA, NDA, SOW, and SaaS ToS risk scoring and redlines for AI procurement agents, via Streamable HTTP MCP and x402.
+runtime: remote
+url: https://clauseguard.stunlist.com/mcp
+homepage: https://clauseguard.stunlist.com
+categories:
+  - legal
+  - productivity
