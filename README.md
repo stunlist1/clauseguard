@@ -1,4 +1,6 @@
 # ClauseGuard — Contract, MSA, NDA, SOW & SaaS ToS Risk and Redline Engine
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stunlist1-clauseguard-7ce649c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stunlist1-clauseguard-7ce649c0)
+
 
 **Live app & API:** [https://clauseguard.stunlist.com](https://clauseguard.stunlist.com)  
 **MCP endpoint (Streamable HTTP):** `https://clauseguard.stunlist.com/mcp`  
